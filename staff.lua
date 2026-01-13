@@ -1,0 +1,37 @@
+return {
+    Owner = {
+        "De_ZHT",
+        "svenlovescats",
+        "sushisaladd",
+        "Rip_Piegg",
+        "night_yes",
+    },
+    Dev = {
+        "extbullet",
+        "BackVVay",
+    },
+    Contributor = {
+        "asmoleIsOn",
+        "uhn3d",
+        "DirtDave1234",
+    },
+    Tester = {
+        "SixDainou",
+        "royisagoated",
+        "boogalisting",
+        "HeLuvsVyxoo",
+        "Shadzqw",
+        "ukx6",
+        "Zachskiie",
+        "IbrahTRG",
+        "RxBlxckx",
+        "Bunny2ToExclusive",
+        "IIsintrix",
+        "littleKeniscool12",
+        "Lxst_Hxpe7",
+        "Foreverspoke",
+        "shenol13",
+        "Den4IK_PLas",
+        "SerpqZ",
+    },
+}
